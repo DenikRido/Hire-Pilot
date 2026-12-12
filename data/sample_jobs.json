@@ -1,0 +1,26 @@
+[
+  {
+    "source": "sample",
+    "source_job_id": "001",
+    "title": "Junior Python Developer",
+    "company": "Example Tech",
+    "description": "Build backend APIs with Python and FastAPI.",
+    "application_url": "https://example.com/careers/001",
+    "location": "Bengaluru, India",
+    "required_skills": ["Python", "SQL"],
+    "preferred_skills": ["FastAPI", "Docker"],
+    "min_years_experience": 0
+  },
+  {
+    "source": "sample",
+    "source_job_id": "002",
+    "title": "Data Analyst",
+    "company": "Example Analytics",
+    "description": "Analyze business data and build reports.",
+    "application_url": "https://example.com/careers/002",
+    "location": "Hyderabad, India",
+    "required_skills": ["SQL", "Excel"],
+    "preferred_skills": ["Python", "Power BI"],
+    "min_years_experience": 1
+  }
+]
