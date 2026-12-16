@@ -1,3 +1,4 @@
 .venv/
 __pycache__/
 /data/jobs.sqlite3
+myenv312
