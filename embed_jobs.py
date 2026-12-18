@@ -19,7 +19,6 @@ def main() -> None:
 
     for job, vector in zip(jobs, vectors, strict=True):
         pass
-    print(text)
 
 if __name__ == "__main__":
     main()
