@@ -20,8 +20,8 @@ class LeverSource(BaseModel):
 
 
 SOURCES = [
-    LeverSource(company="Palantir", board="palantir"),
-    LeverSource(company="Veeva Systems", board="veeva"),
+    LeverSource(company="Palantir", board="palantir", max_jobs=12),
+    LeverSource(company="Veeva Systems", board="veeva", max_jobs=8),
 ]
 
 
