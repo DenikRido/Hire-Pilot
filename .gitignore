@@ -2,3 +2,4 @@
 __pycache__/
 /data/jobs.sqlite3
 myenv312
+/data/qdrant
