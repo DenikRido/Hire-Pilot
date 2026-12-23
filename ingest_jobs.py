@@ -52,6 +52,31 @@ def main() -> None:
     for company, count in counts.items():
         print(f"  {company}: {count}")
 
+        # Step 8: Dataset diversity report
+
+    unique_titles = {
+        job.title.casefold()
+        for job in saved_jobs
+    }
+
+    unique_locations = {
+        job.location
+        for job in saved_jobs
+        if job.location
+    }
+
+    unique_companies = {
+        job.company
+        for job in saved_jobs
+    }
+
+    print("\n----- DATASET SUMMARY -----")
+
+    print(f"Total jobs: {len(saved_jobs)}")
+    print(f"Unique companies: {len(unique_companies)}")
+    print(f"Unique job titles: {len(unique_titles)}")
+    print(f"Unique locations: {len(unique_locations)}")
+
 
 if __name__ == "__main__":
     main()
